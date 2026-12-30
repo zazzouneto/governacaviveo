@@ -38,6 +38,17 @@ python3 proteger.py portal-governanca-original.html docs/index.html   # sem --to
 
 Publique e distribua o token novo. O antigo deixa de funcionar na hora.
 
+## Cockpit da Coordenação de Produto (`cockpit/`)
+
+Página à parte, com senha própria, para a gestão da Coordenação de Produto: torres, roadmap de features, laboratório de ideias, backlog, capacidade, decisões, riscos, escalonamentos e pendências.
+
+- **Endereço:** `https://zazzouneto.github.io/governacaviveo/cockpit/`
+- **Proteção:** igual à do portal (AES-256-GCM, PBKDF2-SHA256 com 600.000 iterações), mas com senha separada. O conteúdo e os dados ficam criptografados dentro do próprio `cockpit/index.html`.
+- **Vídeo do Iagilizador:** usa o `Iagiliza (1).mp4` da raiz. O vídeo **não é criptografado**; quem tiver o link do arquivo consegue abri-lo.
+- **Como atualizar:** as alterações ficam salvas no navegador. No cockpit, clique em **Exportar para o Git**, substitua o `cockpit/index.html` por esse arquivo e faça o commit.
+- **Senha:** nunca grave a senha no repositório. Troque em *Configurações → Trocar senha* e depois exporte e faça o commit.
+- **Importação do Azure DevOps:** em *Backlog → Importar CSV*, a torre de cada item é reconhecida pela Area Path.
+
 ## Limites desta solução (para o gestor)
 
 - **Token compartilhado:** todos usam o mesmo token, então não há registro de quem acessou. Para acesso individual e rastreável, use uma das opções abaixo.
